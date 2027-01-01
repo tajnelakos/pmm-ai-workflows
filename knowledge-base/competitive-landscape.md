@@ -84,7 +84,7 @@ The on-prem gap is real, not a competitor's weakness — flag it early with a pr
 
 **Strengths:** Genuinely fast, aggressive pricing, easy self-serve API onboarding — appeals to banks with a strong in-house data team who plan to build their own targeting models and haven't yet been asked to explain them. *(Source: 3 lost-deal notes, Q1)*
 
-**Weaknesses:** No customer-data layer and no moments — the bank has to build and govern the targeting logic itself. Categories come with a confidence score only. No compliance/audit-log feature. *(Source: product comparison, unconfirmed independently — worth a live demo comparison before repeating as certain)*
+**Weaknesses:** No customer-data layer and no moments — the bank has to build and govern the targeting logic itself. Categories come with a confidence score only. An audit log exists only inside their new Enterprise tier (launched 9 September 2026, alongside single sign-on and annual contracts) — the self-serve, per-call plan most deals are actually quoted on still has none. *(Source: product comparison, unconfirmed independently — worth a live demo comparison before repeating as certain; Enterprise-tier audit log per [competitor analyses, Sep–Oct 2026 edition](../sales-tools/competitor-monitoring/competitor-analyses.html))*
 
 **How we win:** Reframe the conversation from price-per-call to the cost of building, running, and defending moments in-house. Works best once the buyer has forwarded the review pack, so model risk (not just procurement or the data team) has seen the method — see [`personas.md`](./personas.md).
 
